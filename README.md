@@ -1,5 +1,28 @@
 # Mg-alloy / PEO / HA implants after bone-tumour resection: an outcome simulator
 
+Python simulation of whether a dissolving magnesium implant can stop leftover bone-tumour cells while new bone grows.
+
+![Map of simulated outcomes by corrosion rate and blood-flow clearance; success is a narrow diagonal band](figures/fig4_therapeutic_window.png)
+
+*Each square is one simulated implant. Blue means the tumour is eradicated and bone still forms. This map leaves out the hydrogen-gas and implant-depletion limits.*
+
+**In short**
+
+- **What it does:** models corrosion, pH, Mg²⁺, tumour cells and bone growth around an implant for one year, across 2,400 scenarios and 6,000 random samples.
+- **What it found:** success needs a narrow range of corrosion rates, and it only appears where the margin is confined and poorly perfused. Local blood flow matters more than the choice of alloy or coating.
+- **What it is not:** a clinical prediction. The parameters come from the literature or are stated assumptions.
+
+```bash
+pip install -r requirements.txt
+python run_all.py --quick   # smaller, faster run
+```
+
+[Model](#model) · [Full run instructions](#run-it) · [Results](#results) · [Limitations](#limitations)
+
+---
+
+## Background
+
 After a bone tumour is resected, the implant that fills the defect has two
 jobs that can pull against each other:
 
